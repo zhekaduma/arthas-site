@@ -1,0 +1,296 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>История Артаса — Видео</title>
+
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="styles/responsive.css">
+
+    <style>
+
+html {
+    min-height: 100%;
+    background: #091725;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    background: #091725 !important;
+    color: #ffffff;
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+.back-link {
+    color: #a9c5df;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.back-link:hover {
+    color: #ffffff;
+}
+
+.videos-header h1 {
+    color: #ffffff;
+}
+
+.video-card {
+    background: #0d1d2c;
+    border-color: #29465f;
+}
+
+        .videos-page {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 45px 20px 70px;
+        }
+
+        .videos-header {
+            text-align: center;
+            margin-bottom: 45px;
+        }
+
+        .videos-header h1 {
+            font-size: 42px;
+            margin-bottom: 12px;
+        }
+
+        .videos-header p {
+            color: #9eb4c9;
+        }
+
+        .videos-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 20px;
+        }
+
+        .video-card {
+            min-width: 0;
+            overflow: hidden;
+            background: #0d1d2c;
+            border: 1px solid #29465f;
+            border-radius: 8px;
+        }
+
+        .video-wrapper {
+            width: 100%;
+            height: 480px;
+            background: #050b12;
+        }
+
+        .video-wrapper video {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            background: #050b12;
+        }
+
+        .video-info {
+            padding: 20px 22px 23px;
+            min-height: 100px;
+        }
+
+        .video-info h2 {
+            font-size: 21px;
+            margin-bottom: 11px;
+            color: #fff;
+        }
+
+        .video-info p {
+            color: #a9bfd3;
+            font-size: 13px;
+            line-height: 1.5;
+            font-family: Arial, sans-serif;
+        }
+
+        .video-error {
+            display: none;
+            padding: 15px;
+            color: #ffaaaa;
+            font: 13px Arial, sans-serif;
+            text-align: center;
+        }
+
+        .video-card.has-error .video-error {
+            display: block;
+        }
+
+        @media (max-width: 900px) {
+            .videos-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        @media (max-width: 600px) {
+            .videos-page {
+                padding: 25px 14px 45px;
+            }
+
+            .videos-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .videos-header h1 {
+                font-size: 30px;
+            }
+
+            .video-wrapper {
+                height: 460px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<main class="videos-page">
+
+    <a href="index.html" class="back-link">
+        ← Вернуться на главную
+    </a>
+
+    <header class="videos-header">
+        <h1>История Артаса</h1>
+        <p>Путь от наследника Лордерона до Короля-лича</p>
+    </header>
+
+    <section class="videos-grid">
+
+        <!-- Часть 1 -->
+        <article class="video-card">
+            <div class="video-wrapper">
+                <video controls preload="metadata" playsinline>
+                    <source src="assets/video/story/part1.mp4" type="video/mp4">
+                </video>
+            </div>
+            <div class="video-info">
+                <h2>Часть I</h2>
+                <p>Начало истории Артаса Менетила.</p>
+            </div>
+        </article>
+
+        <!-- Часть 2 -->
+        <article class="video-card">
+            <div class="video-wrapper">
+                <video controls preload="metadata" playsinline>
+                    <source src="assets/video/story/part2.mp4" type="video/mp4">
+                </video>
+            </div>
+            <div class="video-info">
+                <h2>Часть II</h2>
+                <p>Падение принца и начало его тёмного пути.</p>
+            </div>
+        </article>
+
+        <!-- Часть 3 -->
+        <article class="video-card">
+            <div class="video-wrapper">
+                <video controls preload="metadata" playsinline>
+                    <source src="assets/video/story/part3.mp4" type="video/mp4">
+                </video>
+            </div>
+            <div class="video-info">
+                <h2>Часть III</h2>
+                <p>Превращение Артаса и его путь к власти.</p>
+            </div>
+        </article>
+
+        <!-- Часть 4 -->
+        <article class="video-card">
+            <div class="video-wrapper">
+                <video controls preload="metadata" playsinline>
+                    <source src="assets/video/story/part4.mp4" type="video/mp4">
+                </video>
+            </div>
+            <div class="video-info">
+                <h2>Часть IV</h2>
+                <p>Продолжение истории падшего принца.</p>
+            </div>
+        </article>
+
+        <!-- Часть 5 -->
+        <article class="video-card">
+            <div class="video-wrapper">
+                <video controls preload="metadata" playsinline>
+                    <source src="assets/video/story/part5.mp4" type="video/mp4">
+                </video>
+            </div>
+            <div class="video-info">
+                <h2>Часть V</h2>
+                <p>Новый этап истории Артаса.</p>
+            </div>
+        </article>
+
+        <!-- Часть 6 -->
+        <article class="video-card">
+            <div class="video-wrapper">
+                <video controls preload="metadata" playsinline>
+                    <source src="assets/video/story/part6.mp4" type="video/mp4">
+                </video>
+            </div>
+            <div class="video-info">
+                <h2>Часть VI</h2>
+                <p>Последние события перед завершением истории.</p>
+            </div>
+        </article>
+
+        <!-- Часть 7 -->
+        <article class="video-card">
+            <div class="video-wrapper">
+                <video controls preload="metadata" playsinline>
+                    <source src="assets/video/story/part7.mp4" type="video/mp4">
+                </video>
+            </div>
+            <div class="video-info">
+                <h2>Часть VII</h2>
+                <p>Артас становится Королём-личом.</p>
+            </div>
+        </article>
+
+        <!-- Финал -->
+        <article class="video-card">
+            <div class="video-wrapper">
+                <video controls preload="metadata" playsinline>
+                    <source src="assets/video/story/final.mp4" type="video/mp4">
+                </video>
+            </div>
+            <div class="video-info">
+                <h2>Финал</h2>
+                <p>Завершение истории Артаса Менетила.</p>
+            </div>
+        </article>
+
+    </section>
+
+</main>
+
+<script>
+    document.querySelectorAll(".video-card video").forEach(video => {
+        video.addEventListener("error", () => {
+            const card = video.closest(".video-card");
+
+            card.classList.add("has-error");
+
+            let message = card.querySelector(".video-error");
+
+            if (!message) {
+                message = document.createElement("div");
+                message.className = "video-error";
+                message.textContent =
+                    "Не удалось загрузить видео. Проверьте путь к файлу и его формат.";
+
+                video.parentElement.appendChild(message);
+            }
+        });
+    });
+</script>
+
+</body>
+</html>

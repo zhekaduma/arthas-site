@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="История Артаса Менетила — от паладина до Короля-лича."
+    />
+    <title>Артас Менетил — История падшего принца</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/style.css" />
+    <link rel="stylesheet" href="styles/responsive.css" />
+    <script src="scripts/script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <a class="logo" href="index.html">ARTHAS</a>
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Открыть меню"
+        aria-expanded="false"
+        aria-controls="primary-navigation"
+      >
+        <span></span><span></span><span></span>
+      </button>
+      <nav
+        class="site-nav"
+        id="primary-navigation"
+        aria-label="Основная навигация"
+      >
+        <a href="#about">О персонаже</a><a href="biography.html">Биография</a
+        ><a href="gallery.html">Галерея</a
+        ><a href="biography.html#voice">Голос</a><a href="videos.html">Видео</a
+        ><a href="#journey">Путь</a><a href="#contact">Контакты</a>
+      </nav>
+    </header>
+    <main>
+      <section class="hero" id="home">
+        <div class="hero__content">
+          <p class="eyebrow">История падшего принца</p>
+          <h1>АРТАС <span>МЕНЕТИЛ</span></h1>
+          <p class="hero__lead">
+            Когда-то он был надеждой Лордерона. Жажда спасти свой народ привела
+            его к проклятому клинку, а затем — на трон Ледяной Короны.
+          </p>
+          <blockquote class="hero__quote">«Я заплачу любую цену»</blockquote>
+          <div class="hero__actions">
+            <a class="button" href="biography.html">Полная биография →</a
+            ><a class="button button--ghost" href="gallery.html"
+              >Открыть галерею</a
+            >
+          </div>
+        </div>
+        <div class="hero__art">
+          <video
+            class="hero__video"
+            autoplay
+            muted
+            loop
+            playsinline
+            preload="metadata"
+            aria-label="Артас в образе Короля-лича"
+          >
+            <source src="assets/video/arthas-hero.mp4" type="video/mp4" />
+            Ваш браузер не поддерживает воспроизведение видео.
+          </video>
+        </div>
+        <a class="scroll-hint" href="#about">Прокрутить вниз ⌄</a>
+      </section>
+      <section class="section about" id="about">
+        <div class="section-heading">
+          <p class="eyebrow">Глава первая</p>
+          <h2>Принц Лордерона</h2>
+          <p>
+            Путь героя, который хотел спасти свой народ — и потерял самого себя.
+          </p>
+        </div>
+        <div class="about__grid">
+          <div class="about__art">
+            <img
+              src="assets/images/arthas-paladin.jpeg"
+              alt="Артас в образе паладина"
+            />
+          </div>
+          <div class="about__copy">
+            <h3>От надежды к падению</h3>
+            <p>
+              Артас Менетил — сын короля Теренаса II, наследник престола
+              Лордерона и ученик паладина Утера Светоносного.
+            </p>
+            <p>
+              Он хотел защитить свой народ любой ценой. Но борьба с чумой
+              нежити, трагедия Стратхольма и поиски источника проклятия
+              постепенно изменили его судьбу.
+            </p>
+            <p>
+              На далёком севере Артас нашёл рунический меч Фростморн. С этого
+              момента началось его падение.
+            </p>
+            <div class="facts">
+              <article class="fact">
+                <strong>Лордерон</strong><span>Родина Артаса</span>
+              </article>
+              <article class="fact">
+                <strong>Фростморн</strong><span>Проклятый клинок</span>
+              </article>
+              <article class="fact">
+                <strong>Утер</strong><span>Наставник</span>
+              </article>
+              <article class="fact">
+                <strong>Нордскол</strong><span>Земля его судьбы</span>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section gallery-preview" id="gallery">
+        <div class="section-heading">
+          <p class="eyebrow">Образы и воспоминания</p>
+          <h2>Галерея Артаса</h2>
+          <p>
+            От молодого принца до повелителя Плети — собрали изображения разных
+            этапов его судьбы.
+          </p>
+        </div>
+        <div class="gallery-preview__grid">
+          <img
+            src="assets/images/arthas-paladin.jpeg"
+            alt="Артас — принц Лордерона"
+            loading="lazy"
+          /><img
+            src="assets/images/arthas-death-knight.jpeg"
+            alt="Артас с Фростморном"
+            loading="lazy"
+          /><img
+            src="assets/images/arthas-lich-king.jpeg"
+            alt="Король-лич Артас"
+            loading="lazy"
+          />
+        </div>
+        <div class="center-action">
+          <a class="button" href="gallery.html">Смотреть всю галерею →</a>
+        </div>
+      </section>
+      <section class="section journey" id="journey">
+        <div class="section-heading">
+          <p class="eyebrow">Три судьбы — одна душа</p>
+          <h2>Путь к Королю-личу</h2>
+          <p>От благородного защитника до повелителя Плети.</p>
+        </div>
+        <div class="journey__grid">
+          <article class="stage">
+            <div class="stage__number">01 / ПАЛАДИН</div>
+            <div class="stage__symbol">✧</div>
+            <h3>Свет и надежда</h3>
+            <p>
+              Принц, посвятивший себя защите королевства. Он верил в
+              справедливость и силу Света.
+            </p>
+            <a class="stage__link" href="biography.html#paladin">Подробнее →</a>
+          </article>
+          <article class="stage">
+            <div class="stage__number">02 / РЫЦАРЬ СМЕРТИ</div>
+            <div class="stage__symbol">❄</div>
+            <h3>Проклятие клинка</h3>
+            <p>Фростморн поглотил его душу. Принц стал оружием Короля-лича.</p>
+            <a class="stage__link" href="biography.html#death-knight"
+              >Подробнее →</a
+            >
+          </article>
+          <article class="stage">
+            <div class="stage__number">03 / КОРОЛЬ-ЛИЧ</div>
+            <div class="stage__symbol">♜</div>
+            <h3>Ледяной трон</h3>
+            <p>
+              Артас занял трон Ледяной Короны и стал повелителем бесчисленной
+              нежити.
+            </p>
+            <a class="stage__link" href="biography.html#lich-king"
+              >Подробнее →</a
+            >
+          </article>
+        </div>
+      </section>
+
+      <section class="section quotes" id="quotes">
+        <p class="eyebrow">Голос Ледяной Короны</p>
+        <div class="quote-mark">“</div>
+        <blockquote class="quote-text">
+          Никто не смеет мне приказывать.
+        </blockquote>
+        <p class="quote-author">АРТАС МЕНЕТИЛ</p>
+      </section>
+      <section class="section contact" id="contact">
+  <div class="section-heading">
+    <p class="eyebrow">Оставь свой след</p>
+    <h2>Обратная связь</h2>
+    <p>
+      Есть замечания, вопросы или предложения?
+      Напиши мне — я обязательно ознакомлюсь с сообщением.
+    </p>
+  </div>
+
+  <form
+    class="contact-form"
+    id="contact-form"
+    action="https://formspree.io/f/xvkrznkv"
+    method="POST"
+  >
+    <!-- Тема письма -->
+    <input
+      type="hidden"
+      name="_subject"
+      value="Новое обращение с сайта об Артасе"
+    />
+
+    <!-- Email для ответа отправителю -->
+    <input type="hidden" name="_replyto" value="" />
+
+    <!-- Скрытое поле для защиты от спама -->
+    <div hidden>
+      <label for="website">Не заполняйте это поле</label>
+      <input
+        type="text"
+        id="website"
+        name="_gotcha"
+        tabindex="-1"
+        autocomplete="off"
+      />
+    </div>
+
+    <label for="name">Имя</label>
+    <input
+      id="name"
+      name="name"
+      type="text"
+      placeholder="Твоё имя"
+      required
+      minlength="2"
+      maxlength="100"
+    />
+
+    <label for="email">Email</label>
+    <input
+      id="email"
+      name="email"
+      type="email"
+      placeholder="Электронная почта"
+      required
+    />
+
+    <label for="subject">Тема обращения</label>
+    <select id="subject" name="subject" required>
+      <option value="" selected disabled>Выбери тему</option>
+      <option value="Жалоба">Жалоба</option>
+      <option value="Ошибка на сайте">Ошибка на сайте</option>
+      <option value="Предложение">Предложение</option>
+      <option value="Вопрос">Вопрос</option>
+      <option value="Другое">Другое</option>
+    </select>
+
+    <label for="message">Сообщение</label>
+    <textarea
+      id="message"
+      name="message"
+      placeholder="Опиши свой вопрос, жалобу или предложение..."
+      required
+      minlength="10"
+      maxlength="5000"
+      rows="6"
+    ></textarea>
+
+    <button class="button" type="submit">
+      Отправить сообщение
+    </button>
+  </form>
+</section>
+    </main>
+    <footer class="site-footer">
+      <a class="logo" href="index.html">ARTHAS</a>
+      <p>Учебный проект по HTML, CSS и JavaScript.</p>
+      <a class="footer-top" href="#top">Наверх ↑</a
+      ><small
+        >© <span id="current-year"></span> Arthas Menethil. Фанатский
+        информационный проект.</small
+      >
+    </footer>
+    <dialog class="lightbox" id="gallery-dialog">
+      <button class="lightbox__close" type="button" aria-label="Закрыть">
+        ×
+      </button>
+      <div class="lightbox__art art-placeholder">
+        <span>МЕСТО ДЛЯ ИЗОБРАЖЕНИЯ</span>
+      </div>
+      <p class="lightbox__caption" id="lightbox-caption"></p>
+    </dialog>
+  </body>
+</html>
